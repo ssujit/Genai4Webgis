@@ -4,9 +4,13 @@ GENIA is a chat-driven WebGIS prototype where a **local LLM** (via Ollama) inter
 
 ![](asset/screenshoot_ui.png)
 
-# Publication
+# Publications
+
+## Peer-reviewed paper
 Rahaman, A.; Sikder, S. K. (2026): **Integrating Local Large Language Models intoWebGIS: An Open-source Framework for Natural Language Interaction.** In: AGIT Conference, 2(1), 116-119. [https://doi.org/10.25598/agit/2026-32](https://doi.org/10.25598/agit/2026-32)
 
+## Software publication
+Rahaman, M. A., & Sikder, S. K. (2026). GENIA: Integrating Local Large Language Models into WebGIS (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25094917
 
 ## Core design
 - **LLM = interpreter** (proposes actions)
