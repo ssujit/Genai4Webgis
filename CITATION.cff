@@ -4,27 +4,29 @@ message: "If you use this software, please cite it."
 type: software
 
 authors:
-- family-names: Rahaman
-  given-names: Md Ashifur
-- family-names: Sikder
-  given-names: Sujit Kumar
-  orcid: "https://orcid.org/0000-0002-0265-7394"
+  - family-names: Rahaman
+    given-names: "Md Ashifur"
+  - family-names: Sikder
+    given-names: "Sujit Kumar"
+    orcid: "https://orcid.org/0000-0002-0265-7394"
 
 version: "1.0.0"
 date-released: 2026-12-10
 license: MIT
 
-abstract: >
-This software is a experimental demo of Natural language based interaction within a webgis environment. The local LLM has been integrated to demonestract the framework. All open source technology has been used so that can be supoortive for direct adoption. 
-This software is taking the minimalist and moduler philosophy so that the adopter can customize with minimum effort. In the currect version we demonestrated only few standard data integration and functionalites just the show the principals.
+abstract: >-
+  This software is an experimental demo of natural language-based interaction within a web GIS environment.
+  The local LLM has been integrated to demonstrate the framework. All open-source technologies have been used
+  so that the software is suitable for direct adoption. This software follows a minimalist and modular philosophy
+  so that adopters can customize it with minimum effort. In the current version, we demonstrated only a few
+  standard data integrations and functionalities to illustrate the principles.
 
 keywords:
+  - "WebGIS"
+  - "Natural-language interaction"
+  - "Large Language Models"
+  - Ollama
+  - OGC
+  - WFS
 
-* WebGIS
-* Natural-language interaction
-* Large Language Models
-* Ollama
-* OGC
-* WFS
-
-repository-code: "https://github.com/ssujit/Genai4Webgis.git"
+repository-code: "https://github.com/ssujit/Genai4Webgis"
