@@ -1,0 +1,36 @@
+{
+  "title": "GENIA: Integrating Local Large Language Models into WebGIS",
+  "upload_type": "software",
+  "description": "GENIA is an open-source, chat-driven WebGIS prototype that integrates a local large language model via Ollama to interpret natural-language intent into structured JSON actions, with deterministic execution in a Leaflet frontend.",
+  "creators": [
+    {
+      "name": "Rahaman, Md Ashifur"
+    },
+    {
+      "name": "Sikder, Sujit Kumar",
+      "orcid": "0000-0002-0265-7394"
+    }
+  ],
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": [
+    "WebGIS",
+    "Natural-language interaction",
+    "Large Language Models",
+    "Ollama",
+    "OGC",
+    "WFS"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.25598/agit/2026-32",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://github.com/ssujit/Genai4Webgis",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}
